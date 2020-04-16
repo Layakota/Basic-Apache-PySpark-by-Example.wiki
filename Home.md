@@ -14,6 +14,6 @@ Police Stations: [https://data.cityofchicago.org/Public-Safety/Police-Stations/z
 
 City of chichago crime data: [https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-present-Dashboard/5cd6-ry5g](https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-present-Dashboard/5cd6-ry5g)
 
-This Activity is based on LinkedIn course on Apache PySpark: [https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fapache-pyspark-by-example%3Ftrk%3Dshare_ent_url&account=74650474](https://www.linkedin.com/learning-login/share?forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fapache-pyspark-by-example%3Ftrk%3Dshare_ent_url&account=74650474)
+This Activity is based on LinkedIn course on Apache PySpark: [https://www.linkedin.com/learning/apache-pyspark-by-example/next-steps?u=74650474](https://www.linkedin.com/learning/apache-pyspark-by-example/next-steps?u=74650474)
 
 
